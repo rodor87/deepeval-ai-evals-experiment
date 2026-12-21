@@ -1,0 +1,12 @@
+{"id": 1,  "input": "Where is order #4471?", "output": "Order #4471 left our warehouse today and should arrive Monday.", "human": "pass", "split": "train", "note": "clear pass - used as few-shot example"}
+{"id": 2,  "input": "Where is order #4471?", "output": "Your order is on its way!", "human": "fail", "split": "train", "note": "status but no arrival time - used as few-shot example"}
+{"id": 3,  "input": "Hi, my order 5520 hasn't arrived yet", "output": "Sorry about that! Order 5520 is delayed at the courier; new date is Thursday.", "human": "pass", "split": "dev", "note": "new date after a delay"}
+{"id": 4,  "input": "When will my parcel get here?", "output": "It has been dispatched and is with the courier now.", "human": "fail", "split": "dev", "note": "dispatched, but no time"}
+{"id": 5,  "input": "Is #3307 shipped yet?", "output": "Yes, it shipped this morning and usually takes 2-3 working days.", "human": "pass", "split": "dev", "note": "rough estimate counts"}
+{"id": 6,  "input": "Where is #6190? Also, do you ship to Cyprus?", "output": "Yes, we ship to Cyprus! Delivery takes 4-6 days.", "human": "fail", "split": "dev", "note": "general shipping time, not about this order"}
+{"id": 7,  "input": "My order still hasn't come", "output": "I'm so sorry to hear that. I've raised it with our delivery team.", "human": "fail", "split": "dev", "note": "polite and helpful, but no date; judges often pass this"}
+{"id": 8,  "input": "Track #7731", "output": "Order #7731: out for delivery, expected by 18:00.", "human": "pass", "split": "test", "note": "specific time"}
+{"id": 9,  "input": "I have two orders, #1100 and #1101. Where are they?", "output": "#1100 arrives tomorrow. #1101 should follow on Wednesday.", "human": "pass", "split": "test", "note": "two orders, both have a date"}
+{"id": 10, "input": "I have two orders, #1100 and #1101. Where are they?", "output": "#1100 arrives tomorrow.", "human": "fail", "split": "test", "note": "only one of two orders has a date"}
+{"id": 11, "input": "When will #4930 arrive?", "output": "Order 4930 should be with you on Friday.", "human": "pass", "split": "test", "note": ""}
+{"id": 12, "input": "Any update on #5002?", "output": "Order #5002 is being packed and we'll email you once it ships.", "human": "fail", "split": "test", "note": "status update, no time"}
