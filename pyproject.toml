@@ -1,0 +1,20 @@
+[project]
+name = "deepeval-ai-evals-experiment"
+version = "0.1.0"
+description = "This is an LLM as a judge experiment for Hamel Husain AI evals concepts using deepeval"
+readme = "README.md"
+authors = [
+    { name = "rodor87", email = "" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "deepeval==4.3.7",
+    "ollama==0.6.5",
+]
+
+[project.scripts]
+deepeval-ai-evals-experiment = "deepeval_ai_evals_experiment:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
